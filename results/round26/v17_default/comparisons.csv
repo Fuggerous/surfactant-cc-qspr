@@ -1,0 +1,7 @@
+version,regime,comparison,dRMSE,low,high,t,p
+v17_default,A,optimism of regular CV: regular - nested,-0.01049180107980463,-0.022115996128752372,-0.0002484377985535319,-0.8468272532669417,0.4076316981825959
+v17_default,A,effect of tuning: nested - fixed,0.0,0.0,0.0,0.0,1.0
+v17_default,A,regular CV against fixed: regular - fixed,-0.01049180107980463,-0.022115996128752372,-0.0002484377985535319,-0.8468272532669417,0.4076316981825959
+v17_default,B,optimism of regular CV: regular - nested,0.0,0.0,0.0,,
+v17_default,B,effect of tuning: nested - fixed,0.0,0.0,0.0,,
+v17_default,B,regular CV against fixed: regular - fixed,0.0,0.0,0.0,,

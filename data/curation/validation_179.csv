@@ -1,0 +1,180 @@
+row,name,SMILES,class,Cc,source,other reported values,median of other reports,label minus median of others,references,widest reported bounds,linear CnEm GC line (0.28 nC - nEO + 2.4),label on the GC line (|diff| < 0.02),S: structure correction (D1),C1: label differs >= 1.0 from other measurements,C2: only source is Schirone et al. 2021 (Abbott gives its quaternary values with k = 0.71),C3: polysorbate label and structure conflict,removed in D2,info: industrial product drawn as an average structure,info: single report from Leng and Acosta 2023 (revised Cc definition)
+0,Sodium octanoate,CCCCCCCC(=O)[O-],anionic,-3.0,current (Mixed_exclude.xlsx),-2.1,-2.1,-0.8999999999999999,Acosta E,0.20000000000000018,,False,,False,False,False,False,False,False
+1,C10 alkylcarboxylate,CCCCCCCCCC(=O)[O-],anionic,-2.55,current (Mixed_exclude.xlsx),-2.75,-2.75,0.20000000000000018,Salager J; Stephen Abbot - Sppeding up the transiti,,,False,,False,False,False,False,False,False
+2,Sodium naphtenate | C12 alkylcarboxylate,CCCCCCCCCCCC(=O)[O-],anionic,-2.1,current (Mixed_exclude.xlsx),"-2.4, -2.3, -0.8, -2.4",-2.3499999999999996,0.24999999999999956,Hammond C; Salager J; Stephen Abbot - Sppeding up the transiti,0.3999999999999999,,False,,False,False,False,False,False,False
+3,C16 alkylcarboxylate,CCCCCCCCCCCCCCCC(=O)[O-],anionic,-1.2,current (Mixed_exclude.xlsx),,,,Stephen Abbot - Sppeding up the transiti,,,False,,False,False,False,False,False,False
+4,C18 alkylcarboxylate,CCCCCCCCCCCCCCCCCC(=O)[O-],anionic,-0.75,current (Mixed_exclude.xlsx),,,,Stephen Abbot - Sppeding up the transiti,,,False,,False,False,False,False,False,False
+5,Ziegler L12,CCCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.9,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,True,False
+6,,CCCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.6,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+7,C12PO8SO4Na,CCCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.3,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+8,,CCCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.0,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+9,C12H25-(PO)14-(EO)2-SO4Na,CCCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCCOCCOS(=O)(=O)[O-],extended,0.74,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+10,,CC(C)CCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.4,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+11,,CC(C)CCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-1.1,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+12,,CC(C)CCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-0.8,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+13,,CC(C)CCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-0.5,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+14,,CC(C)CCCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OS(=O)(=O)[O-],extended,-0.6,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+15,C8-(PO4)-(EO1)-SO4Na | C8-(PO)4-(EO1)-SO4Na | C8PO4EO1SO4Na | C10PO4EO1So4Na,CCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCCOS(=O)(=O)[O-],extended,-2.47,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+16,C8-(PO4)-SO4Na | C10PO4SO4Na | C8-(PO)4-SO4Na | C8PO4SO4Na,CCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OS(=O)([O-])=O,extended,-2.48,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+17,C10-(PO4)-(EO1)-SO4Na | C10-(PO)4-(EO1)-SO4Na,CCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCCOS(=O)(=O)[O-],extended,-2.22,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+18,C1018PO2EOSO4,CCCCCCCCCCOCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCC(C)OCCOCCOS(=O)(=O)[O-],extended,1.99,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+19,C12-SO4-Na | SDS | C12SO4Na | C12 alkylsulfate | C12 Alkyl ester sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-],anionic,-2.46,current (Mixed_exclude.xlsx),"-2.61, -2.3, -2.63, -3, -2.6, -2.7",-2.62,0.16000000000000014,Antón R; Budhathoki M; Hammond C; Leng Z; Salager J; Witthayapanyanon A,0.7000000000000002,,False,,False,False,False,False,False,False
+20,,CCCCCCCCCCCCOCCOCCOS(=O)(=O)[O-],extended,-2.86,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+21,Sodium laureth sulfate | C12-(EO3)-SO4Na | C12EO3SO4Na,CCCCCCCCCCCCOCCOCCOCCOS(=O)(=O)[O-],extended,-2.89,current (Mixed_exclude.xlsx),"-2.42, -2.97",-2.6950000000000003,-0.19499999999999984,Budhathoki M; Design of Viscoelastic Surfactant-Oil-Wa; Jin L; Leng Z,,,False,,False,False,False,False,False,False
+22,,CCCCC(CC)COCC(OCC(OCC(OCC(OS(=O)([O-])=O)C)C)C)C,extended,-2.3,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+23,,CCCCCCC(CC)COCC(OCC(OCC(OCC(OS(=O)([O-])=O)C)C)C)C,extended,-2.1,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+24,,CCCCCCCCC(CC)COCC(OCC(OCC(OCC(OS(=O)([O-])=O)C)C)C)C,extended,-1.8,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+25,C6E3,CCCCCCOCCOCCOCCO,non_ionic,0.1,current (Mixed_exclude.xlsx),0.528,0.528,-0.42800000000000005,Aubry J,0.12800000000000006,1.08,False,,False,False,False,False,False,False
+26,C6E4,CCCCCCOCCOCCOCCOCCO,non_ionic,-1.6,current (Mixed_exclude.xlsx),-0.24,-0.24,-1.36,Aubry J,0.32000000000000006,0.08000000000000007,False,,True,False,False,True,False,False
+27,C8E3,CCCCCCCCOCCOCCOCCO,non_ionic,1.64,current (Mixed_exclude.xlsx),"1.8, 1.792",1.7959999999999998,-0.15599999999999992,Acosta E; Aubry J,0.06400000000000006,1.6400000000000001,True,,False,False,False,False,False,False
+28,C8E4,CCCCCCCCOCCOCCOCCOCCO,non_ionic,0.64,current (Mixed_exclude.xlsx),"0.3, 0.432",0.36599999999999994,0.2740000000000001,Acosta E; Aubry J,0.128,0.6400000000000001,True,,False,False,False,False,False,False
+29,C8E5,CCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,-0.36,current (Mixed_exclude.xlsx),"-1, -0.384, -0.384",-0.384,0.02400000000000002,Acosta E; Aubry J; Lemahieu G,0.32000000000000006,-0.3599999999999999,True,,False,False,False,False,False,False
+30,C8E6,CCCCCCCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.36,current (Mixed_exclude.xlsx),-1.008,-1.008,-0.3520000000000001,Aubry J,0.6400000000000001,-1.3599999999999999,True,,False,False,False,False,False,False
+31,,CCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-3.36,current (Mixed_exclude.xlsx),,,,,,-3.36,True,,False,False,False,False,False,False
+32,C9E4 | OD-5,CCCCCCCCCOCCOCCOCCOCCO,non_ionic,0.92,current (Mixed_exclude.xlsx),"-0.99, -0.96",-0.975,1.895,Zarate-Munoz S; Zarate-Muñoz S,0.33999999999999997,0.9200000000000004,True,,True,False,False,True,True,False
+33,C9E5 | 810FD-5,CCCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,0.8,current (Mixed_exclude.xlsx),"-1.6, -0.45",-1.0250000000000001,1.8250000000000002,Zarate-Munoz S; Zarate-Muñoz S,0.8,-0.07999999999999963,False,,True,False,False,True,True,False
+34,C10E4 | С10E4,CCCCCCCCCCOCCOCCOCCOCCO,non_ionic,1.2,current (Mixed_exclude.xlsx),"1.3, 1.245, 1.296, 1.3",1.298,-0.09800000000000009,Acosta E; Aubry J; Lemahieu G; Salager J,0.06400000000000006,1.2000000000000002,True,,False,False,False,False,False,False
+35,C10E5,CCCCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,-0.45,current (Mixed_exclude.xlsx),"0.1, 0.208, 0.208",0.208,-0.658,Acosta E; Aubry J; Lemahieu G,0.128,0.20000000000000018,False,,False,False,False,False,False,False
+36,C10E6,CCCCCCCCCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.8,current (Mixed_exclude.xlsx),"-0.9, -0.656",-0.7780000000000001,-0.02199999999999991,Acosta E; Aubry J,0.6400000000000001,-0.7999999999999998,True,,False,False,False,False,False,False
+37,,CCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.8,current (Mixed_exclude.xlsx),,,,,,-2.7999999999999994,True,,False,False,False,False,False,False
+38,,CCCCCCCCCCCOCCOCCOCCOCCO,non_ionic,0.62,current (Mixed_exclude.xlsx),,,,,,1.48,False,,False,False,False,False,False,False
+39,C11E5,CCCCCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,0.48,current (Mixed_exclude.xlsx),-1.1,-1.1,1.58,Zarate-Munoz S,0.7999999999999999,0.48,True,,True,False,False,True,False,False
+40,,CCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.52,current (Mixed_exclude.xlsx),,,,,,-2.52,True,,False,False,False,False,False,False
+41,C12E3 | KELA 3,CCCCCCCCCCCCOCCOCCOCCO,non_ionic,2.8,current (Mixed_exclude.xlsx),2.7,2.7,0.09999999999999964,Lemahieu G; Mirzadeh M,0.30000000000000027,2.7600000000000002,False,,False,False,False,False,True,False
+42,C12E4 | С12E4,CCCCCCCCCCCCOCCOCCOCCOCCO,non_ionic,1.76,current (Mixed_exclude.xlsx),"2, 1.77, 1.888, 1.88, 1.9",1.8880000000000001,-0.1280000000000001,Acosta E; Aubry J; Lemahieu G; Salager J,0.06400000000000006,1.7600000000000002,True,,False,False,False,False,False,False
+43,C12E5 | С12E5,CCCCCCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,0.8,current (Mixed_exclude.xlsx),"0.81, 0.864, 0.309, 0.84, 1",0.84,-0.039999999999999925,Acosta E; Antón R; Aubry J; Lemahieu G; Salager J,0.1280000000000001,0.7600000000000002,False,,False,False,False,False,False,False
+44,C12E6 | KELA 6,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.24,current (Mixed_exclude.xlsx),"-0.2, -0.8, -0.08, -0.5, -0.15",-0.20000000000000018,-0.039999999999999813,Acosta E; Aubry J; Ghasemi H; Lemahieu G; Salager J,0.64,-0.23999999999999977,True,,False,False,False,False,True,False
+45,C12E7 | С12E7,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.24,current (Mixed_exclude.xlsx),"-0.705, -0.752, 1.152, -1.1",-0.7284999999999999,-0.5115000000000001,Acosta E; Aubry J; Lemahieu G; Salager J,0.6400000000000001,-1.2399999999999998,True,,False,False,False,False,False,False
+46,C12E8,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.24,current (Mixed_exclude.xlsx),"-1.425, -1.52",-1.4725000000000001,-0.7675000000000001,Aubry J; Lemahieu G,0.96,-2.2399999999999998,True,,False,False,False,False,False,False
+47,KELA 10 | C12E10,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.95,current (Mixed_exclude.xlsx),-4.1,-4.1,1.1499999999999995,Mirzadeh M; Salager J,,-4.24,False,,True,False,False,True,True,False
+48,C13E6,CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.2,current (Mixed_exclude.xlsx),"-0.04, -0.8",-0.42000000000000004,0.22000000000000003,Zarate-Muñoz S,0.4,0.04000000000000048,False,,False,False,False,False,False,False
+49,C13E8,CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.96,current (Mixed_exclude.xlsx),"-1.29, -1.3",-1.295,-0.665,Zarate-Munoz S; Zarate-Muñoz S,0.6000000000000001,-1.9599999999999995,True,,False,False,False,False,False,False
+50,,CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.9,current (Mixed_exclude.xlsx),,,,,,-7.959999999999999,False,,False,False,False,False,False,False
+51,,CCCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.7,current (Mixed_exclude.xlsx),,,,,,-0.6799999999999997,False,,False,False,False,False,False,False
+52,,CCCCCCCCCc1ccc(cc1)OCCO,non_ionic,1.0,current (Mixed_exclude.xlsx),,,,,,,False,Abbott list: C9PhEO2 = 1 (dataset drew 1 EO),False,False,False,False,False,False
+53,C9PhE5,CCCCCCCCCc1ccc(cc1)OCCOCCOCCOCCOCCO,non_ionic,0.12,current (Mixed_exclude.xlsx),-0.1,-0.1,0.22,Zarate-Muñoz S,0.4,,False,,False,False,False,False,False,False
+54,,CCCCCCCCCc1ccc(cc1)OCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.6,current (Mixed_exclude.xlsx),,,,,,,False,Abbott list: C9PhEO9 = -1.6 (dataset drew 8 EO),False,False,False,False,False,False
+55,,CCCCCCCCCc1ccc(cc1)OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.91,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+56,Sorbitan monooleate (Span 80),CCCCCCCCC=CCCCCCCCC(=O)OCC(O)C1OCC(O)C1(O),non_ionic,3.1,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,True,False
+57,,CCCCCCCCC=CCCCCCCCC(=O)OCCOCC(OCCO)C1OC(CC1(OCCO))OCCO,non_ionic,-3.7,current (Mixed_exclude.xlsx),,,,,,,False,"Abbott list: PolySorbate 80 (Tween 80) = -3.7, 20 EO (dataset drew 4 EO)",False,False,False,False,False,False
+58,Span 20,CCCCCCCCCCCC(=O)OCC(O)C1OCC(O)C1(O),non_ionic,3.5,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,True,False
+59,,CCCCCCCCCCCC(=O)OCCOCC(OCCO)C1OCC(OCCO)C1(OCCO),non_ionic,-4.4,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,True,True,False,False
+60,,CCCCCCOC1OC(CO)C(O)C(O)C1(O),non_ionic,-2.2,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+61,,CCCCCCCCCCOC1OC(CO)C(O)C(O)C1(O),non_ionic,-1.55,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+62,,CCCCCCCCCCCCOC1OC(CO)C(O)C(O)C1(O),non_ionic,0.5,current (Mixed_exclude.xlsx),,,,,,,False,,False,False,False,False,False,False
+63,Disodium stearoyl glutamate,CCCCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-],anionic,-5.0,new (Dataset.xlsx),,,,Acosta E,0.40000000000000036,,False,,False,False,False,False,False,False
+64,Sodium lauroyl sarcosinate,CCCCCCCCCCCC(=O)N(C)CC(=O)[O-],anionic,-4.2,new (Dataset.xlsx),,,,Acosta E,0.40000000000000036,,False,,False,False,False,False,False,False
+65,Sodium cocoyl sarcosinate,CCCCCCCCCCCCCC(=O)N(C)CC(=O)[O-],anionic,-2.8,new (Dataset.xlsx),,,,Stephen Abbot - Sppeding up the transiti,,,False,,False,False,False,False,True,False
+66,C14 alkylcarboxylate | Myristic acid sodium salt,CCCCCCCCCCCCCC(=O)[O-],anionic,-2.025,new (Dataset.xlsx),"-1.85, -2.2",-2.0250000000000004,4.440892098500626e-16,Antón R; Salager J,0.5999999999999999,,False,,False,False,False,False,False,False
+67,Sodium oleate,CCCCCCCC/C=C\CCCCCCCC(=O)[O-],anionic,-1.7,new (Dataset.xlsx),,,,Acosta E,0.19999999999999996,,False,,False,False,False,False,False,False
+68,C10 alkylsulfate | C10 Alkyl ester sulfate,CCCCCCCCCCOS(=O)(=O)[O-],anionic,-3.325,new (Dataset.xlsx),"-3.45, -3.2",-3.325,0.0,Antón R; Salager J,,,False,,False,False,False,False,False,False
+69,C14 alkylsulfate | C14 Alkyl ester sulfate,CCCCCCCCCCCCCCOS(=O)(=O)[O-],anionic,-2.375,new (Dataset.xlsx),"-2.55, -2.2",-2.375,0.0,Antón R; Salager J,,,False,,False,False,False,False,False,False
+70,С16-di(diphenyloxide) disulfonate,CCCCCCCCCCCCCCCCc1cc(Oc2cccc(S(=O)(=O)[O-])c2)cc(S(=O)(=O)[O-])c1,anionic,-5.7,new (Dataset.xlsx),,,,Leng Z,,,False,,False,False,False,False,False,True
+71,SMNDS,Cc1ccc2ccccc2c1S(=O)(=O)[O-],anionic,-3.5,new (Dataset.xlsx),,,,Hammond C,1.0,,False,,False,False,False,False,False,False
+72,"Sodium 2,8-naphtalene sulfonate",Cc1ccc2cccc(C)c2c1S(=O)(=O)[O-],anionic,-3.5,new (Dataset.xlsx),,,,Stephen Abbot - Sppeding up the transiti,,,False,,False,False,False,False,False,False
+73,С12 sodium sulfonate,CCCCCCCCCCCCS(=O)(=O)[O-],anionic,-3.0,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+74,C14 Alkyl sulfonate,CCCCCCCCCCCCCCS(=O)(=O)[O-],anionic,-3.0,new (Dataset.xlsx),,,,Antón R,0.7999999999999998,,False,,False,False,False,False,False,False
+75,iC9 benzene sulfonate,CCCCCCC(C)Cc1ccc(S(=O)(=O)[O-])cc1,anionic,-1.6,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+76,C9 benzene sulfonate,CCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1,anionic,-1.6,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+77,C10 isoalkylbenzene sulfonae,CCCCCCCCC(C)c1ccc(S(=O)(=O)[O-])cc1,anionic,-1.2,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+78,twin tail C6 sulfossucinate,CCC(CC)COC(=O)CC(C(=O)OCC(CC)CC)S(=O)(=O)[O-],anionic,-0.933,new (Dataset.xlsx),,,,Witthayapanyanon A,0.20599999999999996,,False,,False,False,False,False,False,False
+79,SDHS,CCCCCCOC(=O)CC(C(=O)OCCCCCC)S(=O)(=O)[O-],anionic,-0.92,new (Dataset.xlsx),-1.15,-1.15,0.22999999999999987,Acosta E; Design of Viscoelastic Surfactant-Oil-Wa; Leng Z,,,False,,False,False,False,False,False,False
+80,C11 benzene sulfonate,CCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1,anionic,-0.8,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+81,iC12 benzene sulfonate,CCCCCCCCCC(C)Cc1ccc(S(=O)(=O)[O-])cc1,anionic,-0.6,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+82,SDBS | C12 LAS | C12 benzene sulfonate,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1,anionic,-0.48,new (Dataset.xlsx),-0.9,-0.9,0.42000000000000004,Antón R; Hammond C; Salager J,0.19999999999999996,,False,,False,False,False,False,False,False
+83,C12 isoalkylbenzene sulfonae,CCCCCCCCCCC(C)c1ccc(S(=O)(=O)[O-])cc1,anionic,-0.48,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+84,C14 isoalkylbenzene sulfonae,CCCCCCCCCCCCC(C)c1ccc(S(=O)(=O)[O-])cc1,anionic,0.24,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+85,C14 benzene sulfonate,CCCCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1,anionic,0.24,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+86,C12 AOXS (orthoxylene sulfonate),CCCCCCCCCCCCc1cc(S(=O)(=O)[O-])c(C)cc1C,anionic,0.48,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+87,i-C12 o-xylene sulfonate,CCCCCCCCCC(C)Cc1ccc(S(=O)(=O)[O-])c(C)c1C,anionic,0.5,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+88,i-C12 p-xylene sulfonate,CCCCCCCCCC(C)Cc1cc(C)c(S(=O)(=O)[O-])cc1C,anionic,0.6,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+89,C15 benzene sulfonate,CCCCCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1,anionic,0.64,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+90,AOT,CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)[O-],anionic,2.46,new (Dataset.xlsx),"2.21, 2.5, 3.5, 2.42",2.46,0.0,Hammond C; Leng Z; Wan W; Witthayapanyanon A,0.40000000000000036,,False,,False,False,False,False,False,False
+91,LDAO,CCCCCCCCCCCC[N+](C)(C)[O-],cationic,-1.0,new (Dataset.xlsx),,,,Schirone D,1.2000000000000002,,False,,False,True,False,True,False,False
+92,EMPIGEN,CCCCCCCCCCCCC[N+](C)(C)[O-],cationic,0.7,new (Dataset.xlsx),,,,Schirone D,1.2,,False,,False,True,False,True,True,False
+93,AMMONYX,CCCCCCCCCCCCCCC[N+](C)(C)[O-],cationic,1.6,new (Dataset.xlsx),,,,Schirone D,0.40000000000000013,,False,,False,True,False,True,True,False
+94,C10 n-alkyl trimethyl ammonium,CCCCCCCCCC[N+](C)(C)C,cationic,-5.22,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+95,LTAB | C12 n-alkyl trimethyl ammonium | C12-trimethylammonium,CCCCCCCCCCCC[N+](C)(C)C,cationic,-3.6,new (Dataset.xlsx),"-4.37, -3.5",-3.935,0.33499999999999996,Antón R; Salager J; Schirone D,1.3999999999999986,,False,,False,False,False,False,False,False
+96,MTAB | C14 n-alkyl trimethyl ammonium | C14-trimethylammonium,CCCCCCCCCCCCCC[N+](C)(C)C,cationic,-3.51,new (Dataset.xlsx),-2.66,-2.66,-0.8499999999999996,Antón R; Salager J; Schirone D,1.0,,False,,False,False,False,False,False,False
+97,C8-ammonium,CCCCCCCC[NH3+],cationic,-2.55,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+98,CTAB | C16-trimethylammonium,CCCCCCCCCCCCCCCC[N+](C)(C)C,cationic,-1.71,new (Dataset.xlsx),-1.7,-1.7,-0.010000000000000009,Antón R; Salager J; Schirone D,0.5999999999999996,,False,,False,False,False,False,False,False
+99,C10-ammonium,CCCCCCCCCC[NH3+],cationic,-1.275,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+100,C12-ammonium,CCCCCCCCCCCC[NH3+],cationic,-0.8,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+101,C18-trimethylammonium,CCCCCCCCCCCCCCCCCC[N+](C)(C)C,cationic,-0.76,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+102,DinoramS,CCCCCCCCCCCCCCCCCCNCCC[NH3+],cationic,-0.68,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,True,False
+103,Quaternary amines,CCCCCCCCCCCCCC[N+](C)(C)c1ccccc1,cationic,-0.6,new (Dataset.xlsx),,,,Kiran S,,,False,,False,False,False,False,False,False
+104,Benzethonium chloride,CC(C)(C)CC(C)(C)c1ccc(OCCOCC[N+](C)(C)Cc2ccccc2)cc1,cationic,-0.53,new (Dataset.xlsx),,,,Leng Z,0.39999999999999997,,False,,False,False,False,False,False,True
+105,C14-ammonium,CCCCCCCCCCCCCC[NH3+],cationic,0.0,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+106,BDHC,CCCCCCCCCCCCCCCC[N+](C)(C)Cc1ccccc1,cationic,0.1,new (Dataset.xlsx),,,,Schirone D,0.5,,False,,False,True,False,True,False,False
+107,C16-ammonium,CCCCCCCCCCCCCCCC[NH3+],cationic,0.85,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+108,CMIC,CCCCCCCCCCCCCCCCn1cc[n+](C)c1,cationic,-7.0,new (Dataset.xlsx),,,,,,,False,,False,True,False,True,False,False
+109,C16-n-pyridinium,CCCCCCCCCCCCCCCC[n+]1ccccc1,cationic,-1.9,new (Dataset.xlsx),,,,Antón R,,,False,,False,False,False,False,False,False
+110,"Ziegler C8, 70%EO, ECA",CCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,-3.3,new (Dataset.xlsx),,,,,,,False,Sasol: Ziegler C8 0PO7EO carboxylate = -3.3 (dataset drew 9 EO),False,False,False,False,True,False
+111,"ZieglerC8, 51% EO",CCCCCCCCOCCOCCOCCOCCOCC(=O)[O-],extended,-2.5,new (Dataset.xlsx),,,,,,,False,Sasol: Ziegler 0PO3EO carboxylate = -2.5 (dataset drew 4 EO),False,False,False,False,True,False
+112,"TDA, 61%EO",CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,-2.5,new (Dataset.xlsx),,,,,,,False,Sasol: TDA 0PO7EO carboxylate = -2.5 (dataset drew 9 EO),False,False,False,False,True,False
+113,"Ziegler C12, C14, 50%EO",CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,-1.9,new (Dataset.xlsx),,,,,,,False,Sasol: Ziegler C12-14 0PO4.5EO carboxylate = -1.9 (dataset drew 6 EO; 4.5 rounded to 5),False,False,False,False,True,False
+114,"Ziegler C12, C14, 40%EO",CCCCCCCCCCCCCOCCOCCOCCOCCOCC(=O)[O-],extended,-1.7,new (Dataset.xlsx),,,,,,,False,Sasol: Ziegler C12-14 0PO3EO carboxylate = -1.7 (dataset drew 4 EO),False,False,False,False,True,False
+115,"TDA, 25%PO, 45%EO",CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COCC(=O)[O-],extended,-1.5,new (Dataset.xlsx),,,,,,,False,"Sasol: TDA 3PO7EO carboxylate = -1.5 (dataset drew 4 PO, 7 EO)",False,False,False,False,True,False
+116,"Guerbet C12, 54%EO",CCCCCCC(CCCC)COCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,-1.1,new (Dataset.xlsx),,,,,,,False,Sasol: Guerbet C12 0PO5EO carboxylate = -1.1 (dataset drew 6 EO),False,False,False,False,True,False
+117,"Ziegler C16, C18, 35%PO, 30%EO",CCCCCCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COCC(=O)[O-],extended,0.2,new (Dataset.xlsx),,,,,,,False,"Sasol: Ziegler C16-18 4.5PO5EO carboxylate = 0.2 (dataset drew 5 PO, 6 EO; 4.5 rounded to 5)",False,False,False,False,True,False
+118,"Guerbet C12, 34%PO, 5%13",CCCCCCC(CCCC)COCCOC(C)COC(C)COC(C)COCC(=O)[O-],extended,0.6,new (Dataset.xlsx),,,,,,,False,"Sasol: Guerbet C12 2PO1EO carboxylate = 0.6 (dataset drew 3 PO, 1 EO)",False,False,False,False,True,False
+119,"Ziegler C16, C18, 43%PO, 15%EO",CCCCCCCCCCCCCCCCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COCC(=O)[O-],extended,1.0,new (Dataset.xlsx),,,,,,,False,"Sasol: Ziegler C16-18 4.5PO2EO carboxylate = 1.0 (dataset drew 6 PO, 3 EO; 4.5 rounded to 5)",False,False,False,False,True,False
+120,C10-(PO4)-SO4Na | C10PO4S | C10PO4SO4Na | C10-(PO)4-SO4Na,CCCCCCCCCCOC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-2.15,new (Dataset.xlsx),"-1.8, -2",-1.9,-0.25,Budhathoki M; Choi F; Jin L; Zarate-Muñoz S,0.3999999999999999,,False,,False,False,False,False,False,False
+121,L-Oxo-123,CCCCCCCCCCCCCOC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.93,new (Dataset.xlsx),,,,Hammond C,,,False,,False,False,False,False,True,False
+122,TDA,CCC(C)CC(C)CCCCC(C)OC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.61,new (Dataset.xlsx),,,,Hammond C,,,False,,False,False,False,False,True,False
+123,"Ziergler C12, 43%PO, 16%EO",CCCCCCCCCCCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.6,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,True,False
+124,Br-Oxo 123,CCCCCCCCCCCC(C)OC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.53,new (Dataset.xlsx),,,,Hammond C,,,False,,False,False,False,False,True,False
+125,"Ft-OXo123, 47%PO, 14%EO sulfate",CCCCCCC(C)CCCCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.5,new (Dataset.xlsx),,,,,,,False,"Sasol: FT-Oxo C12-13 7PO3EO sulfate = -1.5 (dataset drew 8 PO, 1 EO)",False,False,False,False,True,False
+126,"Ft-OXo123, 50%PO, 0%EO sulfate",CCCCCCC(C)CCCCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.3,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,True,False
+127,"Ft-OXo123, 51%PO, 5%EO sulfate | Ft-OXo123, 47%PO, 14%EO sulfate",CCCCCCC(C)CCCCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.3,new (Dataset.xlsx),,,,,,,False,"Sasol: FT-Oxo 23 7PO1EO sulfate = -1.1 (dataset merged it with 7PO3EO at -1.3 and drew 8 PO, 3 EO)",False,False,False,False,True,False
+128,"Br-Oxo, 44%PO, 15%EO",CCCCCCCCCCCC(C)OCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-1.0,new (Dataset.xlsx),,,,Nguyen T,,,False,"Sasol: Br-Oxo C12-13 7PO3EO sulfate = -1.0 (dataset drew 8 PO, 3 EO)",False,False,False,False,True,False
+129,"Ft-OXO123, 60%PO, 10%EO",CCCCCCC(C)CCCCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-0.8,new (Dataset.xlsx),,,,,,,False,"Sasol: FT-Oxo C12-13 12PO3EO carboxylate = -0.77 (dataset drew a sulfate with 13 PO, 3 EO)",False,False,False,False,True,False
+130,C14-(PO)8-SO4Na,CCCCCCCCCCCCCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-0.315,new (Dataset.xlsx),,,,,,,False,,False,False,False,False,False,False
+131,"Ft-OXO123, 66%PO, 8%EO",CCCCCCC(C)CCCCCOCCOCCOCCOC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COC(C)COS(=O)(=O)[O-],extended,-0.2,new (Dataset.xlsx),,,,,,,False,"Sasol: Br-Oxo C12-13 15PO3EO carboxylate = -0.2 (dataset drew a sulfate with 17 PO, 3 EO)",False,False,False,False,True,False
+132,iC13E10,CCCCC(CC)CCC(C)CCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-5.7,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+133,C10E10,CCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-4.7,new (Dataset.xlsx),,,,Salager J,,-4.799999999999999,False,,False,False,False,False,False,False
+134,C9PhE11,CCCCCCCC(C)c1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-4.5,new (Dataset.xlsx),,,,Delgado-Linares J,,,False,,False,False,False,False,False,False
+135,iC8PhE9,CCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-2.8,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+136,iC13E7,CCCCC(CC)CCC(C)CCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-2.7,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+137,iC18PhE12,CCCCCCCCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-2.5,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+138,iNPhE13,CCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-2.45,new (Dataset.xlsx),,,,Acosta E,,,False,,False,False,False,False,False,False
+139,"TDA, ~64",CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.8,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+140,iNPhE10,CCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-1.74,new (Dataset.xlsx),,,,Acosta E,,,False,,False,False,False,False,False,False
+141,iC12PhE9,CCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-1.7,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+142,С10E7,CCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.7,new (Dataset.xlsx),,,,Salager J,,-1.7999999999999994,False,,False,False,False,False,False,False
+143,C9PhE8,CCCCCCCC(C)c1ccc(OCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,-1.5,new (Dataset.xlsx),,,,Delgado-Linares J,,,False,,False,False,False,False,False,False
+144,C13E9,CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.43,new (Dataset.xlsx),,,,,,-2.9599999999999995,False,,False,False,False,False,False,False
+145,"Ft-OXO, EO~52",CCCCCCC(C)CCCCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-1.4,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+146,"TDA, ~57",CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCOCCO,non_ionic,-1.1,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+147,C15E7,CCCCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.7,new (Dataset.xlsx),,,,Optatzi J,,-0.3999999999999999,False,,False,False,False,False,False,False
+148,PEG-7 cocoate,CCCCCCCCCCCCC(=O)OCCOCCOCCOCCOCCOCCOCCO,non_ionic,-0.2,new (Dataset.xlsx),,,,Ghasemi H,,,False,,False,False,False,False,True,False
+149,C13E5,CCCCCCCCCCCCCOCCOCCOCCOCCOCCO,non_ionic,-0.17,new (Dataset.xlsx),,,,,,1.0400000000000005,False,,False,False,False,False,False,False
+150,"TDA, ~52",CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCO,non_ionic,-0.1,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+151,TDA-6,CCCC(CCCCOCCOCCOCCOCCOCCOCCOCCO)CCC(C)CC,non_ionic,0.07,new (Dataset.xlsx),,,,Zarate-Munoz S,0.18,,False,,False,False,False,False,True,False
+152,C4E2,CCCCOCCOCCO,non_ionic,0.192,new (Dataset.xlsx),,,,Aubry J,0.128,1.52,False,,False,False,False,False,False,False
+153,Dodecanol,CCCCCCCCCCCCO,non_ionic,0.2,new (Dataset.xlsx),,,,Hammond C,0.19999999999999998,,False,,False,False,False,False,False,False
+154,iC8PhE6,CCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCO)cc1,non_ionic,0.2,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+155,"Ft-OXO, EO~52",CCCCCCC(C)CCCCCOCCOCCOCCOCCOCCO,non_ionic,0.3,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+156,iC13E4,CCCCC(CC)CCC(C)CCOCCOCCOCCOCCO,non_ionic,0.3,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+157,isoC9PhEO6,CCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCO)cc1,non_ionic,0.33,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+158,C13E1,CCCCCCCCCCCCCOCCO,non_ionic,0.5,new (Dataset.xlsx),,,,Kittithammavong V,0.030000000000000027,5.040000000000001,False,,False,False,False,False,False,False
+159,C9PhE6,CCCCCCCC(C)c1ccc(OCCOCCOCCOCCOCCOCCO)cc1,non_ionic,0.5,new (Dataset.xlsx),,,,Delgado-Linares J,,,False,,False,False,False,False,False,False
+160,iC18PhE9,CCCCCCCCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,0.5,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+161,iNPhE5,CCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCO)cc1,non_ionic,0.86,new (Dataset.xlsx),,,,Acosta E,,,False,,False,False,False,False,False,False
+162,"TDA, ~40",CC(C)CCCC(C)CCC(C)COCCOCCOCCO,non_ionic,1.0,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+163,"Ft-OXO, EO~47",CCCCCCC(C)CCCCCOCCOCCOCCOCCO,non_ionic,1.1,new (Dataset.xlsx),,,,Nguyen T,,,False,,False,False,False,False,True,False
+164,tC8PhEO5.3,CCCCCC(C)(C)c1ccc(OCCOCCOCCOCCOCCO)cc1,non_ionic,1.2,new (Dataset.xlsx),,,,Jin L,,,False,,False,False,False,False,False,False
+165,isoC12PhEO6 | iC12PhE6,CCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCO)cc1,non_ionic,1.25,new (Dataset.xlsx),"1.2, 1.3",1.25,0.0,Salager J,,,False,,False,False,False,False,False,False
+166,C4E1,CCCCOCCO,non_ionic,1.44,new (Dataset.xlsx),,,,Aubry J,0.06400000000000006,2.52,False,,False,False,False,False,False,False
+167,isoC12PhEO5 | iC12PhE5,CCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCO)cc1,non_ionic,1.85,new (Dataset.xlsx),"1.2, 2.5",1.85,0.0,Antón R; Salager J,,,False,,False,False,False,False,False,False
+168,C6E2,CCCCCCOCCOCCO,non_ionic,2.152,new (Dataset.xlsx),"2.4, 1.904",2.152,0.0,Acosta E; Aubry J,0.06400000000000006,2.08,False,,False,False,False,False,False,False
+169,iC8PhE3,CCCCCC(C)Cc1ccc(OCCOCCOCCO)cc1,non_ionic,3.2,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+170,iC18PhE6,CCCCCCCCCCCCCCCC(C)Cc1ccc(OCCOCCOCCOCCOCCOCCO)cc1,non_ionic,3.5,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+171,iC12PhE3,CCCCCCCCCC(C)Cc1ccc(OCCOCCOCCO)cc1,non_ionic,4.3,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+172,iC18PhE3,CCCCCCCCCCCCCCCC(C)Cc1ccc(OCCOCCOCCO)cc1,non_ionic,6.5,new (Dataset.xlsx),,,,Salager J,,,False,,False,False,False,False,False,False
+173,C12Gly2O,CCCCCCCCCCCCOCC(O)COCC(C)O,non_ionic,1.28,new (Dataset.xlsx),,,,Delforce L,,,False,,False,False,False,False,False,False
+174,Alkoxylated phosphate esters,CCCCC(C)C(CC)c1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOP(=O)(O)O)cc1,non_ionic,-2.0,new (Dataset.xlsx),,,,Kiran S,1.5999999999999999,,False,,False,False,False,False,True,False
+175,C9GE6,CCCCCCCCCOCCOCCOCCOCCOCCOCCOCC(O)CO,non_ionic,-3.32,new (Dataset.xlsx),,,,Zarate-Muñoz S,,,False,,False,False,False,False,False,False
+176,Sucrose palmitate,CCCCCCCCCCCCCCCC(=O)OC[C@H]1O[C@H](O[C@]2(CO)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,non_ionic,-0.8,new (Dataset.xlsx),,,,Acosta E,0.4,,False,,False,False,False,False,True,False
+177,Sucrose distearate,CCCCCCCCCCCCCCCCCC(=O)O[C@@H]1[C@@H](O)[C@H](O)[C@@H](CO)O[C@@]1(OC(=O)CCCCCCCCCCCCCCCCC)[C@@]1(CO)O[C@H](CO)[C@@H](O)[C@@H]1O,non_ionic,4.0,new (Dataset.xlsx),,,,Acosta E,0.40000000000000036,,False,,False,False,False,False,True,False
+178,Glycerol monooleate,CCCCCCCC/C=C\CCCCCCCC(=O)OCC(O)CO,non_ionic,6.6,new (Dataset.xlsx),,,,Acosta E,3.0,,False,,False,False,False,False,False,False

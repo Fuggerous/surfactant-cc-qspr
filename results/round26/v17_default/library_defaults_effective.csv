@@ -1,0 +1,4 @@
+learner,trees,learning_rate,depth,other
+XGBoost,100,0.300000012,6.0,"min_child_weight 1, subsample 1, colsample_bytree 1, lambda 1"
+Extra trees,100,,,"max_features 1.0, min_samples_leaf 1"
+CatBoost,1000,0.02983799949288368,6.0,"l2_leaf_reg 3, random_strength 1 (learning rate for 135 training rows)"

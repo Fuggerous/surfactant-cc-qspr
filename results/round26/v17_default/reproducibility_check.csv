@@ -1,0 +1,7 @@
+version,check,dRMSE,low,high,molecules,interval includes 0
+v17_default,"unseen 5-9 - test 0-4, nested",0.012708779163732142,-0.012824680509857668,0.0347275273600995,118,True
+v17_default,"unseen 5-9 - test 0-4, regular (frozen choice)",0.012969688218420816,-0.0119146761603145,0.03579088990576475,118,True
+v17_default,"unseen 5-9 - test 0-4, fixed",0.012708779163732142,-0.012824680509857668,0.0347275273600995,118,True
+v17_default,unseen 5-9: regular frozen - nested,-0.010230892025115956,-0.025159268125715607,0.004206794851463691,118,True
+v17_default,unseen 5-9: fixed - nested,0.0,0.0,0.0,118,True
+v17_default,unseen 5-9: regular re-selected on 5-9 - nested,-0.01049179293686009,-0.02243927349241536,0.0012418219245789817,118,True

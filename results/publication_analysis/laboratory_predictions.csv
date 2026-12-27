@@ -1,0 +1,9 @@
+name,role,SMILES,class_for_model,kind,oil,EACN,T,S,observed,yunusov_pred,yunusov_gc,Cc_star,Q2,sibling in training,HLD yunusov_pred,call yunusov_pred,HLD yunusov_gc,call yunusov_gc,HLD Q2,call Q2
+MES-80,primary,CCCCCCCCCCCCCCCC(C(=O)OC)S(=O)(=O)[O-],anionic,ionic,octane,8,25,15.0,II,-1.33,,-1.34805020110221,0.5018656014363525,False,0.018,III,,,1.85,II
+MES (C16 acid),sensitivity,CCCCCCCCCCCCCCC(C(=O)OC)S(=O)(=O)[O-],anionic,ionic,octane,8,25,15.0,II,,,-1.34805020110221,-0.14619164067869256,False,,,,,1.202,II
+MES (C18 acid),sensitivity,CCCCCCCCCCCCCCCCC(C(=O)OC)S(=O)(=O)[O-],anionic,ionic,octane,8,25,15.0,II,,,-1.34805020110221,0.7991029518699297,False,,,,,2.147,II
+Butanol-3-ethoxylate,primary,CCCCOCCOCCOCCO,non_ionic,nonionic,toluene,1,25,1.5,III,0.22,1.3,-0.02499999999999999,-0.4457542962294845,False,0.245,II,1.325,II,-0.421,I
+Iso-nonylphenol-10-ethoxylate,primary,CCCCCCCC(C)c1ccc(OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)cc1,non_ionic,nonionic,toluene,1,45,5.0,III,-1.88,-2.0,-1.68,-1.7794672919937944,True,-0.2,III,-0.32,I,-0.099,III
+Sodium trideceth-7-carboxylate,primary,CCCCCCCCCCCCCOCCOCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,ionic,toluene,1,25,15.0,III,-2.76,,-2.53805020110221,-2.1420736624326033,True,-0.222,I,,,0.396,II
+Trideceth-7-carboxylate as drawn in Fig. 3d,sensitivity,CCCCCCCCCCCCOCCOCCOCCOCCOCCOCOC(=O)[O-],extended,ionic,toluene,1,25,15.0,III,,,-2.53805020110221,-2.687762627890219,False,,,,,-0.15,III
+Sodium isotrideceth-7-carboxylate,sensitivity,CC(C)CCCC(C)CCC(C)COCCOCCOCCOCCOCCOCCOCCOCC(=O)[O-],extended,ionic,toluene,1,25,15.0,III,,,-2.53805020110221,-2.6964590457103825,True,,,,,-0.158,III

@@ -1,0 +1,33 @@
+set,strategy,half_width,points,retrieval
+"non-reference targets, middle-homolog reference",S0,0.8,5,0.4069767441860465
+"non-reference targets, middle-homolog reference",S0,1.2,7,0.5697674418604651
+"non-reference targets, middle-homolog reference",S0,1.6,9,0.6744186046511628
+"non-reference targets, middle-homolog reference",S0,2.0,11,0.7906976744186046
+"non-reference targets, middle-homolog reference",S1,0.8,5,0.4883720930232558
+"non-reference targets, middle-homolog reference",S1,1.2,7,0.7209302325581395
+"non-reference targets, middle-homolog reference",S1,1.6,9,0.7790697674418605
+"non-reference targets, middle-homolog reference",S1,2.0,11,0.8488372093023255
+"non-reference targets, middle-homolog reference",M1,0.8,5,0.5930232558139535
+"non-reference targets, middle-homolog reference",M1,1.2,7,0.7906976744186046
+"non-reference targets, middle-homolog reference",M1,1.6,9,0.872093023255814
+"non-reference targets, middle-homolog reference",M1,2.0,11,0.9302325581395349
+"non-reference targets, middle-homolog reference",M2,0.8,5,0.7093023255813954
+"non-reference targets, middle-homolog reference",M2,1.2,7,0.872093023255814
+"non-reference targets, middle-homolog reference",M2,1.6,9,0.9418604651162791
+"non-reference targets, middle-homolog reference",M2,2.0,11,0.9651162790697675
+"non-reference targets, middle-homolog reference",M3,0.8,5,0.6395348837209303
+"non-reference targets, middle-homolog reference",M3,1.2,7,0.7558139534883721
+"non-reference targets, middle-homolog reference",M3,1.6,9,0.9069767441860465
+"non-reference targets, middle-homolog reference",M3,2.0,11,0.9418604651162791
+"non-reference targets, middle-homolog reference",M5,0.8,5,0.7325581395348837
+"non-reference targets, middle-homolog reference",M5,1.2,7,0.8372093023255814
+"non-reference targets, middle-homolog reference",M5,1.6,9,0.9186046511627907
+"non-reference targets, middle-homolog reference",M5,2.0,11,0.9418604651162791
+"all 165 molecules, no reference",S0,0.8,5,0.36363636363636365
+"all 165 molecules, no reference",S0,1.2,7,0.5212121212121212
+"all 165 molecules, no reference",S0,1.6,9,0.6424242424242425
+"all 165 molecules, no reference",S0,2.0,11,0.7515151515151515
+"all 165 molecules, no reference",S1,0.8,5,0.4909090909090909
+"all 165 molecules, no reference",S1,1.2,7,0.6484848484848484
+"all 165 molecules, no reference",S1,1.6,9,0.7393939393939394
+"all 165 molecules, no reference",S1,2.0,11,0.8242424242424242

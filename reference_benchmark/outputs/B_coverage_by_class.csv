@@ -1,0 +1,33 @@
+set,strategy,class,targets,coverage,mean_half_width
+"non-reference targets, middle-homolog reference",S0,anionic,21,0.9523809523809523,3.0628571428571427
+"non-reference targets, middle-homolog reference",S0,cationic,8,0.75,2.9650000000000003
+"non-reference targets, middle-homolog reference",S0,extended,15,1.0,3.057499999999999
+"non-reference targets, middle-homolog reference",S0,non_ionic,42,0.9047619047619048,3.2147619047619056
+"non-reference targets, middle-homolog reference",S1,anionic,21,0.9523809523809523,2.4082705810678577
+"non-reference targets, middle-homolog reference",S1,cationic,8,0.625,2.3094145754442787
+"non-reference targets, middle-homolog reference",S1,extended,15,1.0,2.345252132727441
+"non-reference targets, middle-homolog reference",S1,non_ionic,42,0.9285714285714286,2.762356175704286
+"non-reference targets, middle-homolog reference",M1,anionic,21,0.9523809523809523,1.771428571428571
+"non-reference targets, middle-homolog reference",M1,cationic,8,0.375,1.47
+"non-reference targets, middle-homolog reference",M1,extended,15,1.0,1.7499999999999998
+"non-reference targets, middle-homolog reference",M1,non_ionic,42,0.9285714285714286,1.9749523809523808
+"non-reference targets, middle-homolog reference",M2,anionic,21,0.9523809523809523,1.3
+"non-reference targets, middle-homolog reference",M2,cationic,8,0.875,1.2999999999999998
+"non-reference targets, middle-homolog reference",M2,extended,15,1.0,1.3000000000000003
+"non-reference targets, middle-homolog reference",M2,non_ionic,42,0.8095238095238095,1.2205952380952385
+"non-reference targets, middle-homolog reference",M3,anionic,21,0.9523809523809523,1.748040652057405
+"non-reference targets, middle-homolog reference",M3,cationic,8,1.0,1.840370625049322
+"non-reference targets, middle-homolog reference",M3,extended,15,1.0,1.6787931723134664
+"non-reference targets, middle-homolog reference",M3,non_ionic,42,0.8571428571428571,1.5900796886173367
+"non-reference targets, middle-homolog reference",M5,anionic,21,0.9523809523809523,1.6055183978264171
+"non-reference targets, middle-homolog reference",M5,cationic,8,0.625,1.4176017547812017
+"non-reference targets, middle-homolog reference",M5,extended,15,1.0,1.5516376952994582
+"non-reference targets, middle-homolog reference",M5,non_ionic,42,0.9285714285714286,1.7467624162032942
+"all 165 molecules, no reference",S0,anionic,34,0.9411764705882353,3.4019117647058827
+"all 165 molecules, no reference",S0,cationic,14,0.9285714285714286,3.274107142857143
+"all 165 molecules, no reference",S0,extended,41,0.975609756097561,3.5362195121951214
+"all 165 molecules, no reference",S0,non_ionic,76,0.8552631578947368,3.243453947368421
+"all 165 molecules, no reference",S1,anionic,34,0.9117647058823529,2.807200035712352
+"all 165 molecules, no reference",S1,cationic,14,0.7142857142857143,2.520385811469132
+"all 165 molecules, no reference",S1,extended,41,0.975609756097561,2.943328629795936
+"all 165 molecules, no reference",S1,non_ionic,76,0.881578947368421,2.7129625055508475

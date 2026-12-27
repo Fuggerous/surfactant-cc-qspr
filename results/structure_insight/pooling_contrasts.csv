@@ -1,0 +1,25 @@
+set,contrast,dRMSE,low,high,molecules
+"Coverage test, repeats 0-4",class models - one model (MVH8 + anchor),0.027080476396964537,-0.026161904521251986,0.08520469515712151,119
+"Coverage test, repeats 0-4",class models - one model (ridge),-0.009420303174775935,-0.11014131737680445,0.08921298472507876,119
+"Coverage test, repeats 0-4",ridge - MVH8 + anchor (one model),0.29110430797619347,0.14558959743862496,0.43009098951869457,119
+"Coverage test, repeats 0-4","class models - one model (ridge, |z| clipped; sensitivity)",-0.007485078300912051,-0.11604568998412544,0.10432995868818233,119
+"Coverage test, repeats 0-4","class models - one model (MVH8 + anchor), Nonionic",0.11692270563498419,0.04188643257558128,0.1935139674367378,57
+"Coverage test, repeats 0-4","class models - one model (MVH8 + anchor), Anionic",-0.06869473916240687,-0.13611857416214931,0.019113278630765403,27
+"Coverage test, repeats 0-4","class models - one model (MVH8 + anchor), Cationic",-0.10640451290859432,-0.2014773257488552,-0.0030370867383700557,10
+"Coverage test, repeats 0-4","class models - one model (MVH8 + anchor), Extended",-0.15361682096338686,-0.2796574000374167,-0.018267090644462726,25
+"Coverage test, repeats 5-9",class models - one model (MVH8 + anchor),0.03063659760448112,-0.03927988341341493,0.10351532282518029,119
+"Coverage test, repeats 5-9",class models - one model (ridge),0.012354923436254328,-0.10362118895529,0.1272363736363293,119
+"Coverage test, repeats 5-9",ridge - MVH8 + anchor (one model),0.3373928936670635,0.19193434420553543,0.48576796322566046,119
+"Coverage test, repeats 5-9","class models - one model (ridge, |z| clipped; sensitivity)",0.03209810322678641,-0.0987581334131954,0.1578815620697067,119
+"Coverage test, repeats 5-9","class models - one model (MVH8 + anchor), Nonionic",0.10616259231845637,0.005471078263393884,0.20185893924016995,57
+"Coverage test, repeats 5-9","class models - one model (MVH8 + anchor), Anionic",-0.0023060828765011365,-0.04838627905724254,0.05750483264770312,27
+"Coverage test, repeats 5-9","class models - one model (MVH8 + anchor), Cationic",-0.20410642340213492,-0.4028293917882896,-0.005552352680211121,10
+"Coverage test, repeats 5-9","class models - one model (MVH8 + anchor), Extended",-0.12155765381809114,-0.2895527208674757,0.06213333956529377,25
+New head-group family (leave-one-group-out),class models - one model (MVH8 + anchor),0.10763102998660434,-0.07082883693619432,0.2916982005375922,152
+New head-group family (leave-one-group-out),class models - one model (ridge),8.348617271204338,3.730822172089323,12.13821417791873,152
+New head-group family (leave-one-group-out),ridge - MVH8 + anchor (one model),0.41824112868909324,0.13801915358000108,0.6690117603273067,152
+New head-group family (leave-one-group-out),"class models - one model (ridge, |z| clipped; sensitivity)",1.3491260248865806,0.9508119245986405,1.7400211958656686,152
+New head-group family (leave-one-group-out),"class models - one model (MVH8 + anchor), Nonionic",-0.26723092675223326,-0.4233873281505159,-0.09374960982380798,76
+New head-group family (leave-one-group-out),"class models - one model (MVH8 + anchor), Anionic",0.6253647621117966,0.24112792533458374,1.0034169320100055,34
+New head-group family (leave-one-group-out),"class models - one model (MVH8 + anchor), Cationic",,,,1
+New head-group family (leave-one-group-out),"class models - one model (MVH8 + anchor), Extended",0.3782483270828596,0.0879223939305528,0.6588014348874338,41

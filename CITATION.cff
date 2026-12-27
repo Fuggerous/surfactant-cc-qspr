@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+title: "Data and code for: Measurement-Efficient Prediction of Surfactant Characteristic Curvature: Head-Group Transferability, Series-Level Bias, and Single-Reference Calibration"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/Fuggerous/surfactant-cc-qspr"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+abstract: >-
+  Curated characteristic-curvature (Cc) data for 165 anionic, cationic, nonionic and extended surfactants, split designs,
+  held-out predictions, executed notebooks and analysis scripts for structure-based Cc prediction, head-group transfer,
+  series-level error and single-reference calibration (submitted to Industrial & Engineering Chemistry Research, December 2026).
+authors:
+  - family-names: "Dulyadech"
+    given-names: "Affan"
+    affiliation: "The Petroleum and Petrochemical College, Chulalongkorn University"
+  - family-names: "Suriyapraphadilok"
+    given-names: "Uthaiporn"
+    affiliation: "The Petroleum and Petrochemical College, Chulalongkorn University"
+  - family-names: "Charoensaeng"
+    given-names: "Ampira"
+    affiliation: "The Petroleum and Petrochemical College, Chulalongkorn University"
+  - family-names: "Sueviriyapan"
+    given-names: "Natthapong"
+    affiliation: "The Petroleum and Petrochemical College, Chulalongkorn University"
+    email: "natthapong.su@chula.ac.th"
+keywords:
+  - "surfactant"
+  - "characteristic curvature"
+  - "hydrophilic-lipophilic deviation"
+  - "QSPR"
+  - "microemulsion"
+  - "machine learning"

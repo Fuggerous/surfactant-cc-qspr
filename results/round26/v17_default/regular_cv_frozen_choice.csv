@@ -1,0 +1,9 @@
+member,configuration,k,corr,yj,clip,lam
+m1_xgb_rdkit,0,25,0.9,True,3.0,0.75
+m2_xgb_phys,0,25,0.9,True,3.0,0.75
+m3_et_phys,0,25,0.9,True,3.0,0.75
+m4_cat_phys,0,25,0.9,True,3.0,0.75
+m5_hyb_xgb,0,25,0.9,True,3.0,0.75
+m6_hyb_et,0,25,0.9,True,3.0,0.75
+m7_hyb_cat,0,25,0.9,True,3.0,0.75
+m8_xgb_fp,0,25,0.9,True,3.0,0.75

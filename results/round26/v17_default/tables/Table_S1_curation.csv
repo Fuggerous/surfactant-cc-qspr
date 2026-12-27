@@ -1,0 +1,5 @@
+version,change,molecules affected,molecules
+D0,literature compilation,0,179
+D1,structures corrected to the nominal EO/PO number or head group,18,179
+D2,"labels removed (conflicting or single-source values, structure conflict)",11,168
+D3,computed group-contribution labels replaced by measured medians / removed,14,165

@@ -1,0 +1,16 @@
+protocol,row,Cc,pred,lam,set,training,excluded_identical_row,name
+nested,165,-4.38,-2.5334866,,external,F_all,,iC12PhE18
+nested,166,-3.3,-2.9447007,,external,F_all,,Sodium tridecyl sulfonate
+nested,168,-0.7,-4.40506,,external,F_all,,Dodecyl sulfobetaine
+nested,169,-2.1,-5.2761164,,external,F_all,,Cocamidopropylbetaine
+fixed,165,-4.38,-3.0011387,,external,F_all,,iC12PhE18
+fixed,166,-3.3,-2.965761,,external,F_all,,Sodium tridecyl sulfonate
+fixed,168,-0.7,-4.0383844,,external,F_all,,Dodecyl sulfobetaine
+fixed,169,-2.1,-4.9914775,,external,F_all,,Cocamidopropylbetaine
+regular,165,-4.38,-2.4726565,,external,F_all,,iC12PhE18
+regular,166,-3.3,-3.0549986,,external,F_all,,Sodium tridecyl sulfonate
+regular,168,-0.7,-4.4933524,,external,F_all,,Dodecyl sulfobetaine
+regular,169,-2.1,-5.3993955,,external,F_all,,Cocamidopropylbetaine
+nested,167,-1.2,-1.2535154,,external,F_without_row4,4,Sodium stearate (octadecyl carboxylate)
+fixed,167,-1.2,-1.1868979,,external,F_without_row4,4,Sodium stearate (octadecyl carboxylate)
+regular,167,-1.2,-1.2459686,,external,F_without_row4,4,Sodium stearate (octadecyl carboxylate)

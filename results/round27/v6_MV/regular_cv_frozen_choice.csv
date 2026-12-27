@@ -1,0 +1,5 @@
+member,best_inner_or_test_RMSE,best_trial,pipe k,pipe corr,pipe yj,pipe clip,learner n_estimators,learner learning_rate,learner max_depth,learner min_child_weight,learner subsample,learner colsample_bytree,learner reg_lambda,learner reg_alpha,learner gamma,learner max_features,learner min_samples_leaf,learner iterations,learner depth,learner l2_leaf_reg,learner random_strength,lam
+m1_xgb_rdkit,0.8356581285745669,97,25,0.9,True,3.0,850.0,0.11037996768261096,3.0,5.929632103381841,0.8477517116401586,0.7098252648647898,0.8052387337455522,0.0,0.0,,,,,,,
+m2_xgb_phys,0.820342155094157,99,20,0.9,False,3.0,900.0,0.02282256373792205,6.0,5.273271727365512,0.7378965041222084,0.9604325914397217,0.13755260309171607,0.0,0.0,,,,,,,
+m3_et_phys,0.8675313837199622,76,15,0.85,False,3.0,350.0,,16.0,,,,,,,0.28827292978970914,1.0,,,,,
+m4_cat_phys,0.8413096953592922,23,40,0.9,True,3.0,,0.06253852403913691,,,,,,,,,,1200.0,5.0,1.3520695949362227,1.1357609312365167,

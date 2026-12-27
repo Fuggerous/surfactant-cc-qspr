@@ -1,0 +1,119 @@
+===== analysis design
+rotating           n=118/32/7 M0:1.097/1.501 M1:0.983/1.316 M2:0.751/0.962 M3:0.909/1.227 M4:0.773/0.999 M5:0.742/1.035
+rule_middle        n=86/32/7 M0:1.105/1.498 M1:0.820/1.057 M2:0.640/0.829 M3:0.774/1.043 M4:0.672/0.854 M5:0.722/0.987
+rule_shortest      n=86/32/7 M0:1.061/1.454 M1:1.084/1.453 M2:0.774/0.969 M3:0.877/1.199 M4:0.773/1.053 M5:0.687/0.947
+rule_longest       n=86/32/7 M0:1.051/1.414 M1:1.226/1.608 M2:0.831/1.016 M3:1.119/1.437 M4:0.853/1.100 M5:0.756/1.077
+k1_on_k2_targets   n=92/19/6 M0:1.048/1.460 M1:1.110/1.448 M2:0.759/0.954 M3:0.986/1.323 M4:0.777/1.026 M5:0.755/1.040
+k2                 n=92/19/6 M0:1.048/1.460 M1:0.959/1.254 M2:0.656/0.826 M3:0.877/1.146 M4:0.672/0.889 M5:0.722/1.007
+M5-M3 series [-0.167 -0.265 -0.068] cluster [-0.167 -0.27  -0.019] wins s (21, 32) c (5, 7)
+M5-M1 series [-0.241 -0.371 -0.099] cluster [-0.241 -0.467 -0.12 ] wins s (21, 32) c (7, 7)
+M5-M2 series [-0.009 -0.105  0.096] cluster [-0.009 -0.137  0.198] wins s (18, 32) c (3, 7)
+M5-M4 series [-0.031 -0.123  0.066] cluster [-0.031 -0.129  0.085] wins s (19, 32) c (5, 7)
+M3-M1 series [-0.074 -0.219  0.089] cluster [-0.074 -0.375  0.122] wins s (21, 32) c (6, 7)
+M5-M0 series [-0.355 -0.529 -0.204] cluster [-0.355 -0.514 -0.261] wins s (25, 32) c (7, 7)
+M3-M0 series [-0.188 -0.417 -0.003] cluster [-0.188 -0.436 -0.064] wins s (17, 32) c (5, 7)
+rule_middle M5-M2 [ 0.082 -0.052  0.218] (15, 32) M2-M3 [-0.134 -0.235 -0.019]
+rule_middle M5-M3 [-0.052 -0.181  0.08 ] (13, 32) M5-M1 [-0.097 -0.197  0.025] M3-M0 [-0.331 -0.578 -0.121]
+rule_shortest M5-M2 [-0.087 -0.239  0.066] (18, 32) M2-M3 [-0.103 -0.269  0.08 ]
+rule_shortest M5-M3 [-0.19  -0.385 -0.003] (19, 32) M5-M1 [-0.397 -0.62  -0.15 ] M3-M0 [-0.184 -0.399  0.048]
+rule_longest M5-M2 [-0.075 -0.261  0.149] (19, 32) M2-M3 [-0.288 -0.481 -0.093]
+rule_longest M5-M3 [-0.363 -0.662 -0.057] (19, 32) M5-M1 [-0.47  -0.814 -0.131] M3-M0 [ 0.067 -0.254  0.376]
+noise {0.1: {'M0': 1.097, 'M1': 0.988, 'M2': 0.755, 'M3': 0.913, 'M4': 0.776, 'M5': 0.744}, 0.27: {'M0': 1.097, 'M1': 1.012, 'M2': 0.783, 'M3': 0.943, 'M4': 0.802, 'M5': 0.752}, 0.5: {'M0': 1.097, 'M1': 1.068, 'M2': 0.851, 'M3': 1.008, 'M4': 0.87, 'M5': 0.773}}
+===== comparison design
+rotating           n=118/32/7 M0:0.995/1.457 M1:0.983/1.316 M2:0.751/0.962 M3:0.861/1.148 M4:0.773/0.999 M5:0.705/1.009
+rule_middle        n=86/32/7 M0:1.000/1.449 M1:0.820/1.057 M2:0.640/0.829 M3:0.743/0.986 M4:0.672/0.854 M5:0.692/0.964
+rule_shortest      n=86/32/7 M0:0.952/1.405 M1:1.084/1.453 M2:0.774/0.969 M3:0.832/1.118 M4:0.773/1.053 M5:0.617/0.896
+rule_longest       n=86/32/7 M0:0.936/1.346 M1:1.226/1.608 M2:0.831/1.016 M3:1.054/1.359 M4:0.853/1.100 M5:0.746/1.062
+k1_on_k2_targets   n=92/19/6 M0:0.961/1.412 M1:1.110/1.448 M2:0.759/0.954 M3:0.933/1.243 M4:0.777/1.026 M5:0.715/1.013
+k2                 n=92/19/6 M0:0.961/1.412 M1:0.959/1.254 M2:0.656/0.826 M3:0.829/1.077 M4:0.672/0.889 M5:0.682/0.980
+M5-M3 series [-0.156 -0.256 -0.032] cluster [-0.156 -0.25  -0.037] wins s (22, 32) c (6, 7)
+M5-M1 series [-0.278 -0.407 -0.14 ] cluster [-0.278 -0.518 -0.14 ] wins s (22, 32) c (7, 7)
+M5-M2 series [-0.046 -0.14   0.057] cluster [-0.046 -0.169  0.15 ] wins s (17, 32) c (3, 7)
+M5-M4 series [-0.068 -0.15   0.024] cluster [-0.068 -0.17   0.037] wins s (23, 32) c (5, 7)
+M3-M1 series [-0.122 -0.254  0.004] cluster [-0.122 -0.409  0.027] wins s (23, 32) c (6, 7)
+M5-M0 series [-0.291 -0.491 -0.144] cluster [-0.291 -0.446 -0.142] wins s (24, 32) c (6, 7)
+M3-M0 series [-0.134 -0.406  0.074] cluster [-0.134 -0.382  0.032] wins s (15, 32) c (4, 7)
+rule_middle M5-M2 [ 0.051 -0.08   0.186] (16, 32) M2-M3 [-0.103 -0.225  0.019]
+rule_middle M5-M3 [-0.052 -0.189  0.089] (19, 32) M5-M1 [-0.128 -0.228 -0.012] M3-M0 [-0.257 -0.558 -0.04 ]
+rule_shortest M5-M2 [-0.157 -0.298  0.001] (22, 32) M2-M3 [-0.059 -0.23   0.117]
+rule_shortest M5-M3 [-0.215 -0.368 -0.065] (23, 32) M5-M1 [-0.467 -0.691 -0.243] M3-M0 [-0.12  -0.378  0.112]
+rule_longest M5-M2 [-0.085 -0.262  0.126] (17, 32) M2-M3 [-0.223 -0.44  -0.012]
+rule_longest M5-M3 [-0.308 -0.645  0.039] (20, 32) M5-M1 [-0.48  -0.823 -0.135] M3-M0 [ 0.118 -0.241  0.468]
+noise {0.1: {'M0': 0.995, 'M1': 0.988, 'M2': 0.755, 'M3': 0.867, 'M4': 0.777, 'M5': 0.706}, 0.27: {'M0': 0.995, 'M1': 1.01, 'M2': 0.781, 'M3': 0.893, 'M4': 0.799, 'M5': 0.714}, 0.5: {'M0': 0.995, 'M1': 1.072, 'M2': 0.855, 'M3': 0.962, 'M4': 0.873, 'M5': 0.739}}
+                                            set strategy                  label  targets  retrieval  mean_half_width  mean_points  winkler  misses  mean_overshoot_of_misses  within_0.2_at_centre
+non-reference targets, middle-homolog reference       S0  class prior, no model       86      0.919            3.127       17.674    8.687       7                     1.495                 0.116
+non-reference targets, middle-homolog reference       S1 no-reference QSPR (M0)       86      0.919            2.561       14.558    7.270       7                     1.320                 0.105
+non-reference targets, middle-homolog reference       M1      constant transfer       86      0.895            1.839       11.488    5.109       9                     0.684                 0.151
+non-reference targets, middle-homolog reference       M2       group increments       86      0.884            1.261        8.326    3.686      10                     0.501                 0.244
+non-reference targets, middle-homolog reference       M3        residual offset       86      0.919            1.667       10.023    4.787       7                     0.892                 0.198
+non-reference targets, middle-homolog reference       M5         blended anchor       86      0.919            1.648        9.884    4.981       7                     1.035                 0.140
+                all 165 molecules, no reference       S0  class prior, no model      165      0.909            3.351       18.697    8.899      15                     1.208                 0.103
+                all 165 molecules, no reference       S1 no-reference QSPR (M0)      165      0.897            2.773       15.606    7.871      17                     1.128                 0.115
+                                            set strategy  half_width  points  retrieval
+non-reference targets, middle-homolog reference       S0         0.8       5      0.407
+non-reference targets, middle-homolog reference       S0         1.2       7      0.570
+non-reference targets, middle-homolog reference       S0         1.6       9      0.674
+non-reference targets, middle-homolog reference       S0         2.0      11      0.791
+non-reference targets, middle-homolog reference       S1         0.8       5      0.488
+non-reference targets, middle-homolog reference       S1         1.2       7      0.721
+non-reference targets, middle-homolog reference       S1         1.6       9      0.779
+non-reference targets, middle-homolog reference       S1         2.0      11      0.849
+non-reference targets, middle-homolog reference       M1         0.8       5      0.593
+non-reference targets, middle-homolog reference       M1         1.2       7      0.791
+non-reference targets, middle-homolog reference       M1         1.6       9      0.872
+non-reference targets, middle-homolog reference       M1         2.0      11      0.930
+non-reference targets, middle-homolog reference       M2         0.8       5      0.709
+non-reference targets, middle-homolog reference       M2         1.2       7      0.872
+non-reference targets, middle-homolog reference       M2         1.6       9      0.942
+non-reference targets, middle-homolog reference       M2         2.0      11      0.965
+non-reference targets, middle-homolog reference       M3         0.8       5      0.640
+non-reference targets, middle-homolog reference       M3         1.2       7      0.756
+non-reference targets, middle-homolog reference       M3         1.6       9      0.907
+non-reference targets, middle-homolog reference       M3         2.0      11      0.942
+non-reference targets, middle-homolog reference       M5         0.8       5      0.733
+non-reference targets, middle-homolog reference       M5         1.2       7      0.837
+non-reference targets, middle-homolog reference       M5         1.6       9      0.919
+non-reference targets, middle-homolog reference       M5         2.0      11      0.942
+                all 165 molecules, no reference       S0         0.8       5      0.364
+                all 165 molecules, no reference       S0         1.2       7      0.521
+                all 165 molecules, no reference       S0         1.6       9      0.642
+                all 165 molecules, no reference       S0         2.0      11      0.752
+                all 165 molecules, no reference       S1         0.8       5      0.491
+                all 165 molecules, no reference       S1         1.2       7      0.648
+                all 165 molecules, no reference       S1         1.6       9      0.739
+                all 165 molecules, no reference       S1         2.0      11      0.824
+                                            set strategy     class  targets  coverage  mean_half_width
+non-reference targets, middle-homolog reference       S0   anionic       21     0.952            3.063
+non-reference targets, middle-homolog reference       S0  cationic        8     0.750            2.965
+non-reference targets, middle-homolog reference       S0  extended       15     1.000            3.057
+non-reference targets, middle-homolog reference       S0 non_ionic       42     0.905            3.215
+non-reference targets, middle-homolog reference       S1   anionic       21     0.952            2.408
+non-reference targets, middle-homolog reference       S1  cationic        8     0.625            2.309
+non-reference targets, middle-homolog reference       S1  extended       15     1.000            2.345
+non-reference targets, middle-homolog reference       S1 non_ionic       42     0.929            2.762
+non-reference targets, middle-homolog reference       M1   anionic       21     0.952            1.771
+non-reference targets, middle-homolog reference       M1  cationic        8     0.375            1.470
+non-reference targets, middle-homolog reference       M1  extended       15     1.000            1.750
+non-reference targets, middle-homolog reference       M1 non_ionic       42     0.929            1.975
+non-reference targets, middle-homolog reference       M2   anionic       21     0.952            1.300
+non-reference targets, middle-homolog reference       M2  cationic        8     0.875            1.300
+non-reference targets, middle-homolog reference       M2  extended       15     1.000            1.300
+non-reference targets, middle-homolog reference       M2 non_ionic       42     0.810            1.221
+non-reference targets, middle-homolog reference       M3   anionic       21     0.952            1.748
+non-reference targets, middle-homolog reference       M3  cationic        8     1.000            1.840
+non-reference targets, middle-homolog reference       M3  extended       15     1.000            1.679
+non-reference targets, middle-homolog reference       M3 non_ionic       42     0.857            1.590
+non-reference targets, middle-homolog reference       M5   anionic       21     0.952            1.606
+non-reference targets, middle-homolog reference       M5  cationic        8     0.625            1.418
+non-reference targets, middle-homolog reference       M5  extended       15     1.000            1.552
+non-reference targets, middle-homolog reference       M5 non_ionic       42     0.929            1.747
+                all 165 molecules, no reference       S0   anionic       34     0.941            3.402
+                all 165 molecules, no reference       S0  cationic       14     0.929            3.274
+                all 165 molecules, no reference       S0  extended       41     0.976            3.536
+                all 165 molecules, no reference       S0 non_ionic       76     0.855            3.243
+                all 165 molecules, no reference       S1   anionic       34     0.912            2.807
+                all 165 molecules, no reference       S1  cationic       14     0.714            2.520
+                all 165 molecules, no reference       S1  extended       41     0.976            2.943
+                all 165 molecules, no reference       S1 non_ionic       76     0.882            2.713
+{'MAE S0 on all 165 molecules, no reference': [1.487539393939394, 1.9738801842609854, 165], 'MAE S1 on all 165 molecules, no reference': [1.1986546519672754, 1.643938643182055, 165], 'MAE S0 on non-reference targets, middle-homolog reference': [1.363546511627907, 1.8527666537521164, 86], 'MAE S1 on non-reference targets, middle-homolog reference': [1.1049531604202316, 1.4980671475508172, 86]}
+B diff [0.116 0.027 0.207]

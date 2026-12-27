@@ -1,0 +1,18 @@
+kind,family,cls,pairs,series,median,low,high
+CH2,acyl amino acid,anionic,1,1,0.7000000000000002,,
+CH2,alcohol ethoxylate,non_ionic,28,6,0.1963333333333333,0.0933333333333333,0.2949999999999999
+CH2,alkyl glycoside,non_ionic,3,1,0.45,,
+CH2,alkyl sulfate,anionic,3,1,0.2375,,
+CH2,alkyl sulfonate,anionic,1,1,0.0,,
+CH2,alkylphenol ethoxylate,non_ionic,13,4,0.3299999999999999,0.3299999999999999,0.33
+CH2,aryl sulfonate,anionic,14,1,0.36,,
+CH2,carboxylate,anionic,15,1,0.2249999999999999,,
+CH2,ether carboxylate,extended,1,1,0.16,,
+CH2,ether sulfate,extended,6,3,0.12499999999999994,0.0733333333333333,0.13499999999999995
+CH2,protonated amine,cationic,10,1,0.41874999999999996,,
+CH2,quaternary ammonium,cationic,10,1,0.51625,,
+EO,alcohol ethoxylate,non_ionic,59,6,-0.8,-0.9995,-0.5475
+EO,alkylphenol ethoxylate,non_ionic,30,4,-0.9916666666666667,-1.0,-0.43
+EO,ether carboxylate,extended,3,3,-0.1999999999999999,-0.2666666666666666,-0.0999999999999999
+EO,ether sulfate,extended,2,2,-0.11500000000000005,,
+PO,ether sulfate,extended,12,1,0.15,,

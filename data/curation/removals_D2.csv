@@ -1,0 +1,12 @@
+row,name,Cc,other reported values,median of other reports,references,reason
+26,C6E4,-1.6,-0.24,-0.24,Aubry J,C1 label conflict
+32,C9E4 | OD-5,0.92,"-0.99, -0.96",-0.975,Zarate-Munoz S; Zarate-Muñoz S,C1 label conflict
+33,C9E5 | 810FD-5,0.8,"-1.6, -0.45",-1.0250000000000001,Zarate-Munoz S; Zarate-Muñoz S,C1 label conflict
+39,C11E5,0.48,-1.1,-1.1,Zarate-Munoz S,C1 label conflict
+47,KELA 10 | C12E10,-2.95,-4.1,-4.1,Mirzadeh M; Salager J,C1 label conflict
+59,,-4.4,,,,C3 polysorbate laurate drawn with 4 EO at -4.4; Abbott lists Tween 20 (20 EO) at -7.9
+91,LDAO,-1.0,,,Schirone D,C2 LDAO
+92,EMPIGEN,0.7,,,Schirone D,C2 EMPIGEN
+93,AMMONYX,1.6,,,Schirone D,C2 AMMONYX
+106,BDHC,0.1,,,Schirone D,C2 BDHC
+108,CMIC,-7.0,,,,C2 CMIC

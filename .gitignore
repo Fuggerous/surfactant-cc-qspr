@@ -1,0 +1,18 @@
+# runtime folders created when the scripts or notebooks are re-run
+head_group_analysis/engine/run/
+cache/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.venv/
+venv/
+sensitivity/r26cache/
+results_publication*/
+results_round26*/
+results_round27*/
+results_data_validation/
+results_phase_prediction/

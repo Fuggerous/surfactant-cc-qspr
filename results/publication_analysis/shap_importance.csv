@@ -1,0 +1,52 @@
+descriptor,mean |SHAP|,block
+S_q_neg,0.45097563151760534,Surfactant descriptors (S_)
+S_nEO,0.4493611324768921,Surfactant descriptors (S_)
+cls_non_ionic,0.44879802986185935,Class indicators
+S_tailC_total,0.4206454583056499,Surfactant descriptors (S_)
+S_hetero_head,0.32031361983726875,Surfactant descriptors (S_)
+H_logP_head,0.23345441095980005,Head/tail descriptors (H_)
+H_link_ester,0.22554998835895826,Head/tail descriptors (H_)
+H_griffin,0.19077512463156562,Head/tail descriptors (H_)
+S_nPO,0.17343978106536836,Surfactant descriptors (S_)
+cls_anionic,0.16828243907696297,Class indicators
+S_q_pos,0.1478109368202741,Surfactant descriptors (S_)
+S_tail_over_head,0.1451386679711165,Surfactant descriptors (S_)
+cls_extended,0.14377172770571353,Class indicators
+S_tailC_max,0.13821688130476048,Surfactant descriptors (S_)
+H_head_core,0.13449176149628675,Head/tail descriptors (H_)
+H_ion_carboxylate,0.10706432688950566,Head/tail descriptors (H_)
+H_ion_sulfate,0.10403560050602807,Head/tail descriptors (H_)
+H_ion_quatN,0.07201696307214325,Head/tail descriptors (H_)
+H_OH_head,0.05547712216352723,Head/tail descriptors (H_)
+S_tail_branch,0.054975556032893946,Surfactant descriptors (S_)
+H_ion_protN,0.03639306309141364,Head/tail descriptors (H_)
+MinEStateIndex,0.03445672220295483,RDKit descriptors
+FP_45,0.03370951068678743,Morgan counts
+SMR_VSA5,0.029022435962137612,RDKit descriptors
+S_tail_aromatic,0.024780561584431524,Surfactant descriptors (S_)
+MaxPartialCharge,0.024532196399222266,RDKit descriptors
+MolLogP,0.021152351560699095,RDKit descriptors
+FP_288,0.021119443473376555,Morgan counts
+NHOHCount,0.021087465836690585,RDKit descriptors
+FP_729,0.019590813801577588,Morgan counts
+BalabanJ,0.018595887215627372,RDKit descriptors
+H_tail_unsat,0.01811320536449959,Head/tail descriptors (H_)
+HallKierAlpha,0.017783891684887837,RDKit descriptors
+SPS,0.016927314124170416,RDKit descriptors
+BCUT2D_LOGPHI,0.016635173027166297,RDKit descriptors
+H_link_arylether,0.01629861140801877,Head/tail descriptors (H_)
+BCUT2D_MRLOW,0.015677029128018088,RDKit descriptors
+MaxAbsEStateIndex,0.014871422805398247,RDKit descriptors
+FP_362,0.014775852137873613,Morgan counts
+S_n_tails,0.01082966957727922,Surfactant descriptors (S_)
+H_ion_sulfonate,0.009425206740072828,Head/tail descriptors (H_)
+FP_591,0.007117763647570425,Morgan counts
+FP_259,0.006149608379777373,Morgan counts
+H_link_amide,0.004990587057490051,Head/tail descriptors (H_)
+H_ion_aromN,0.004148757036160045,Head/tail descriptors (H_)
+FP_64,0.002761845682252896,Morgan counts
+FP_688,0.0022642685222498678,Morgan counts
+FP_244,0.001856473872127633,Morgan counts
+FP_481,0.0015152268335364366,Morgan counts
+FP_87,0.0006291638392852325,Morgan counts
+H_ion_phosphate,0.0003485763387191431,Head/tail descriptors (H_)

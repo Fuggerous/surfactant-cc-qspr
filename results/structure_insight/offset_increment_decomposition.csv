@@ -1,0 +1,11 @@
+set,quantity,value,low,high,series,molecule predictions
+New head group (leave-one-group-out),offset RMSE (head-group term),1.2993704931263133,0.8822919112367019,1.6749463390552621,32,118
+New head group (leave-one-group-out),increment residual RMSE,0.75043793812892,0.619840078246881,0.873733468980911,32,118
+New head group (leave-one-group-out),within-series SD (no increments),0.8073123089391422,0.6373791093597426,0.9524054514248533,32,118
+New head group (leave-one-group-out),increment residual - offset,-0.5489325549973932,-0.888723310342376,-0.16605058257009692,32,118
+New head group (leave-one-group-out),increment residual - within-series SD,-0.056874370810222175,-0.16864363055901951,0.07307029792401382,32,118
+"Coverage test, repeats 0-4 (both held out)",offset RMSE (head-group term),0.5593055925484895,0.4000289481001752,0.7657502794329165,20,310
+"Coverage test, repeats 0-4 (both held out)",increment residual RMSE,0.36390633387827837,0.2801962497500875,0.44799737757442554,20,310
+"Coverage test, repeats 0-4 (both held out)",within-series SD (no increments),0.6468841252538019,0.5367346543765381,0.7513022908326911,20,310
+"Coverage test, repeats 0-4 (both held out)",increment residual - offset,-0.19539925867021118,-0.36882972650960716,-0.06592673618915001,20,310
+"Coverage test, repeats 0-4 (both held out)",increment residual - within-series SD,-0.28297779137552354,-0.39974293447697273,-0.1664814746226828,20,310

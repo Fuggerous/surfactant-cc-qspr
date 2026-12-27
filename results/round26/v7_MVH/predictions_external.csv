@@ -1,0 +1,16 @@
+protocol,training,set,row,Cc,pred,lam,name,family,family_in_training,series_relative_in_training,anchor_used,excluded_identical_row
+nested,F_all,external,165,-4.38,-2.6216621,,iC12PhE18,alkylphenol ethoxylate,True,False,False,
+nested,F_all,external,166,-3.3,-2.9432454,,Sodium tridecyl sulfonate,alkyl sulfonate,True,True,False,
+nested,F_all,external,168,-0.7,-4.5064216,,Dodecyl sulfobetaine,sulfobetaine,False,False,False,
+nested,F_all,external,169,-2.1,-5.2176466,,Cocamidopropylbetaine,carboxybetaine,False,False,False,
+regular,F_all,external,165,-4.38,-2.7472804,,iC12PhE18,alkylphenol ethoxylate,True,False,False,
+regular,F_all,external,166,-3.3,-3.0020385,,Sodium tridecyl sulfonate,alkyl sulfonate,True,True,False,
+regular,F_all,external,168,-0.7,-4.1503773,,Dodecyl sulfobetaine,sulfobetaine,False,False,False,
+regular,F_all,external,169,-2.1,-5.056474,,Cocamidopropylbetaine,carboxybetaine,False,False,False,
+fixed,F_all,external,165,-4.38,-3.0011387,,iC12PhE18,alkylphenol ethoxylate,True,False,False,
+fixed,F_all,external,166,-3.3,-2.965761,,Sodium tridecyl sulfonate,alkyl sulfonate,True,True,False,
+fixed,F_all,external,168,-0.7,-4.0383844,,Dodecyl sulfobetaine,sulfobetaine,False,False,False,
+fixed,F_all,external,169,-2.1,-4.9914775,,Cocamidopropylbetaine,carboxybetaine,False,False,False,
+nested,F_without_row4,external,167,-1.2,-1.2484211,,Sodium stearate (octadecyl carboxylate),carboxylate,True,True,False,4
+regular,F_without_row4,external,167,-1.2,-1.2809893,,Sodium stearate (octadecyl carboxylate),carboxylate,True,True,False,4
+fixed,F_without_row4,external,167,-1.2,-1.1868979,,Sodium stearate (octadecyl carboxylate),carboxylate,True,True,False,4

@@ -1,0 +1,26 @@
+,value
+version,v7_MVH
+python,3.13.17
+platform,Linux-6.18.44-fc-v185-x86_64-with-glibc2.39
+CPUs,2
+jobs,2
+numpy,2.5.3
+pandas,3.0.5
+scikit-learn,1.9.1
+xgboost,3.4.1
+catboost,1.2.10
+rdkit,2026.09.1
+shap,0.54.1
+dataset md5,b1dcee47dda83718c6d3694a8ca86613
+design file md5 (groups only),5864f2c084ae642b2917cce02c5fb056
+members,"m1_xgb_rdkit, m2_xgb_phys, m3_et_phys, m4_cat_phys, m5_hyb_xgb, m6_hyb_et, m7_hyb_cat"
+configurations per member,30
+training sets,169
+model fits,35490
+fitting time this session (min),0.1
+unseen-data training sets (repeats 5-9 + final models),132
+unseen-data model fits,27720
+unseen-data fitting time this session (min),50.0
+external file md5,134daf7d76f3824ba099bb96a7ff816b
+total runtime (min),50.6
+smoke run,False

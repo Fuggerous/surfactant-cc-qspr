@@ -1,0 +1,23 @@
+,value
+version,v7_MVH
+search,"Optuna 5.0.0 TPESampler(multivariate, group), 100 trials, 10 startup"
+python,3.13.17
+platform,Linux-6.18.44-fc-v185-x86_64-with-glibc2.39
+CPUs,2
+jobs,2
+numpy,2.5.3
+pandas,3.0.5
+scikit-learn,1.9.1
+xgboost,3.4.1
+catboost,1.2.10
+rdkit,2026.09.1
+shap,0.54.1
+dataset md5,b1dcee47dda83718c6d3694a8ca86613
+external file md5,134daf7d76f3824ba099bb96a7ff816b
+members,"m1_xgb_rdkit, m2_xgb_phys, m3_et_phys, m4_cat_phys, m5_hyb_xgb, m6_hyb_et, m7_hyb_cat"
+search jobs,144
+frozen-setting jobs,66
+member searches,336
+fitting time this session (min),0.1
+total runtime (min),0.4
+smoke run,False
